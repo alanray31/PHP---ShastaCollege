@@ -1,5 +1,8 @@
 # PHP---ShastaCollege
 
+**New here? Read [HOW-TO.md](HOW-TO.md)**: what every PHP file does, how to run it, everyday tasks, testing,
+deploying and troubleshooting.
+
 Shasta College assignment: email notification sign-up and login for the Be Fierce NFL Predictor, plus the
 other PHP code from the project. All PHP is collected here.
 
